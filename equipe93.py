@@ -53,12 +53,13 @@ plt.plot(x_exact, y_ex, '-', label='Solution exacte')
 
 plt.xlabel('x')
 plt.ylabel('Température')
-plt.title('Distribution stationnaire de température')
+plt.title('Comparaison de la distribution stationnaire de la température')
 plt.legend()
 plt.grid(True)
 plt.tight_layout()
 plt.show()
 
+print(f'beta1 = {beta1}, beta2 = {beta2}')
 
 #2
 h_values = np.array([L/3, L/6, L/100, L/10**3, L/10**4], dtype=float)
@@ -86,7 +87,7 @@ plt.figure(figsize=(8, 5))
 plt.loglog(h_values, E_values, 'o-', label='Erreur max E(h)')
 plt.xlabel('h')
 plt.ylabel('E(h)')
-plt.title("Erreur maximale en fonction de h")
+plt.title("Évolution de l'erreur maximale en fonction du pas h")
 plt.grid(True, which='both')
 plt.legend()
 plt.tight_layout()
